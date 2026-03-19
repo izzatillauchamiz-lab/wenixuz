@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Wenix — Contact</title>
+
+<style>
+body {
+    margin: 0;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background:
+        linear-gradient(rgba(0,0,0,0.75), rgba(0,0,0,0.75)),
+        url("IMG_6997.JPG") no-repeat center center fixed;
+    background-size: cover;
+    color: #b89439;
+    text-align: center;
+}
+
+/* MAIN CONTAINER */
+.container {
+    max-width: 480px;
+    margin: 50px auto;
+    padding: 30px 25px;
+    background: transparent;
+    border: 3px solid #b89439;
+    border-radius: 22px;
+    box-shadow: 0 0 25px rgba(184,148,57,0.35);
+}
+
+/* LOGO */
+.logo {
+    width: 130px;
+    height: 130px;
+    margin-bottom: 20px;
+    border-radius: 50%;
+    object-fit: cover;
+    border: 3px solid #b89439;
+    box-shadow: 0 6px 18px rgba(184,148,57,0.4);
+    background: #000;
+}
+
+h1 {
+    font-size: 2.6rem;
+    letter-spacing: 3px;
+    margin-bottom: 8px;
+}
+
+.slogan {
+    font-size: 1rem;
+    color: #F2D675;
+    margin-bottom: 12px;
+    opacity: 0.9;
+}
+
+.subtitle {
+    font-size: 1.1rem;
+    letter-spacing: 1px;
+    color: #dfc674;
+    margin-bottom: 35px;
+}
+
+.btn {
+    display: block;
+    width: 90%;
+    margin: 16px auto;
+    padding: 16px 0;
+    border-radius: 20px;
+    text-decoration: none;
+    font-size: 1.1rem;
+    font-weight: bold;
+    transition: 0.3s ease;
+    background: transparent;
+    color: #dfc674;
+    border: 2px solid #b89439;
+}
+
+.btn:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 8px 18px rgba(184,148,57,0.45);
+}
+
+.footer {
+    margin-top: 35px;
+    padding-top: 22px;
+    border-top: 1px solid rgba(184,148,57,0.45);
+    font-size: 0.95rem;
+    color: #dfc674;
+}
+
+/* CALL PAGE */
+#call {
+    display: none;
+    height: 100vh;
+    align-items: center;
+    justify-content: center;
+    background:
+        linear-gradient(rgba(0,0,0,0.8), rgba(0,0,0,0.8)),
+        url("IMG_6997.JPG") no-repeat center center fixed;
+    background-size: cover;
+}
+
+#call:target {
+    display: flex;
+}
+
+.number-box {
+    padding: 45px 35px;
+    border-radius: 24px;
+    background: transparent;
+    border: 3px solid #b89439;
+    box-shadow: 0 0 25px rgba(184,148,57,0.4);
+}
+
+.number {
+    font-size: 2.3rem;
+    font-weight: bold;
+    letter-spacing: 3px;
+    color: #b89439;
+}
+</style>
+</head>
+
+<body>
+
+<div class="container">
+    <img src="logo.png" class="logo" alt="Wenix Logo">
+
+    <h1>WENIX</h1>
+    <div class="slogan"><i>Wenix: nafislik siz bilan.</i></div>
+    <div class="subtitle">Chinni Va Bagemalar</div>
+
+    <!-- 1. CALL -->
+    <a href="#call" class="btn">Telefon raqam</a>
+
+    <!-- 2. TELEGRAM CHANNEL -->
+    <a href="https://t.me/wenixuz" class="btn" target="_blank">Telegram kanal</a>
+
+    <!-- 3. PRIVATE CHAT -->
+    <a href="https://t.me/abduaziz_rajabov" class="btn" target="_blank">Admin</a>
+
+    <div class="footer">
+        <p>Working Time: 9:00 AM – 7:00 PM</p>
+        <p>Abu Saxiy 2-qator, 85-do’kon ✨</p>
+    </div>
+</div>
+
+<div id="call">
+    <div class="number-box">
+        <div class="number">+998 95 213 55 00</div>
+    </div>
+</div>
+
+</body>
+</html>
